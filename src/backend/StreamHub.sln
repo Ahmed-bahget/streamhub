@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Api", "StreamHub.Api\StreamHub.Api.csproj", "{7CD6D8A0-268D-49DC-9A6B-3E8A04FB042A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Application", "StreamHub.Application\StreamHub.Application.csproj", "{0A8A49B7-7C51-4047-B0E7-EBCF73537EBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Domain", "StreamHub.Domain\StreamHub.Domain.csproj", "{F9EBBEEA-03BF-4E83-8575-465E1C7DA615}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Infrastructure", "StreamHub.Infrastructure\StreamHub.Infrastructure.csproj", "{6D51CD84-83B1-4E2D-9D16-A5A512226607}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CD6D8A0-268D-49DC-9A6B-3E8A04FB042A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CD6D8A0-268D-49DC-9A6B-3E8A04FB042A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CD6D8A0-268D-49DC-9A6B-3E8A04FB042A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CD6D8A0-268D-49DC-9A6B-3E8A04FB042A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A8A49B7-7C51-4047-B0E7-EBCF73537EBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A8A49B7-7C51-4047-B0E7-EBCF73537EBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A8A49B7-7C51-4047-B0E7-EBCF73537EBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A8A49B7-7C51-4047-B0E7-EBCF73537EBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9EBBEEA-03BF-4E83-8575-465E1C7DA615}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9EBBEEA-03BF-4E83-8575-465E1C7DA615}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9EBBEEA-03BF-4E83-8575-465E1C7DA615}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9EBBEEA-03BF-4E83-8575-465E1C7DA615}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D51CD84-83B1-4E2D-9D16-A5A512226607}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D51CD84-83B1-4E2D-9D16-A5A512226607}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D51CD84-83B1-4E2D-9D16-A5A512226607}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D51CD84-83B1-4E2D-9D16-A5A512226607}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
