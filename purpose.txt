@@ -1,0 +1,5 @@
+After first workshop on networking and second one on testing i want to apply :
+
+1- to make stream app make stream and also videos and files and photos so i use how can this be done in networking
+
+2- write test cases to see if this working good 
