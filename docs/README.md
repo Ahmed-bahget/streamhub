@@ -2,6 +2,14 @@
 
 This folder contains the project documentation, organized by software delivery phases.
 
+## Start Here (Team Agreements)
+- `working-agreement.md` - How we work (GitHub flow, PR rules, DoR/DoD, conventions)
+- `adr/0001-architecture-modular-monolith.md` - Architecture decision (Modular Monolith + Clean Architecture)
+
+## Architecture Details
+- `architecture/module-boundaries.md` - Module responsibilities, ownership, dependency rules
+- `architecture/backend-folder-structure.md` - Backend folder structure (current/target/future option)
+
 ## Phase Documents
 1. `phases/01-discovery-business.md` - Problem, users, scope, success criteria
 2. `phases/02-requirements.md` - Functional and non-functional requirements

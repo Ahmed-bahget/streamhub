@@ -93,40 +93,54 @@ This document defines the initial backend module boundaries for StreamHub.
 - Cross-module synchronous calls go through interfaces in `Application` (e.g., `IStreamAccessService`, `IUserContext`).
 - Realtime events are published from application/use-case logic, not directly from EF entities.
 
-## 3) Suggested Folder Structure (Backend)
+## 3) Folder Structure (Target Now)
+
+Use the existing layer projects and place module code inside each one. (Full tree: `docs/architecture/backend-folder-structure.md`)
 
 ```text
 src/backend/
-  StreamHub.Api/                 # Host, controllers, hubs, DI setup
-  StreamHub.Application/         # Shared abstractions (optional) / composition
-  StreamHub.Domain/              # Shared primitives only (or minimal)
-  StreamHub.Infrastructure/      # Shared infra wiring (DbContext, providers)
-
-  (Target structure as code grows)
-  Modules/
-    Auth/
-      Auth.Domain/
-      Auth.Application/
-      Auth.Infrastructure/
-      Auth.Api/
-    Streams/
-      Streams.Domain/
-      Streams.Application/
-      Streams.Infrastructure/
-      Streams.Api/
-    Chat/
-    Uploads
-    MediaIntegration
+  StreamHub.Api/
+    Modules/
+      Auth/
+      Streams/
+      Chat/
+      Uploads/
+      MediaIntegration/
+  StreamHub.Application/
+    Common/
+    Modules/
+      Auth/
+      Streams/
+      Chat/
+      Uploads/
+      MediaIntegration/
+  StreamHub.Domain/
+    Common/
+    Modules/
+      Auth/
+      Streams/
+      Chat/
+      Uploads/
+      MediaIntegration/
+  StreamHub.Infrastructure/
+    Persistence/
+    Services/
+    Modules/
+      Auth/
+      Streams/
+      Chat/
+      Uploads/
+      MediaIntegration/
+  StreamHub.sln
 ```
 
 ## 4) MVP Pragmatic Compromise
 
 For the first implementation steps (to move fast):
 - Keep the existing single-project solution structure.
-- Introduce module folders/namespaces first:
-  - `StreamHub.Domain/Modules/Auth/...`
-  - `StreamHub.Application/Modules/Auth/...`
-  - etc.
-- Extract to separate projects per module only when the codebase grows enough to justify it.
+- Add module folders/namespaces first (e.g., `StreamHub.Domain/Modules/Auth/...`, `StreamHub.Application/Modules/Auth/...`).
+- Keep boundaries clear (ownership + no direct cross-module data access shortcuts).
+- Move existing scaffolded code gradually; no big-bang refactor.
 
-This keeps the monolith simple now while preserving clean boundaries.
+## 5) Future Option (Only if needed later)
+If module isolation becomes painful at scale, we may split into separate projects per module. This is **not** the MVP structure and should be revisited only with a clear need (and a new ADR).
